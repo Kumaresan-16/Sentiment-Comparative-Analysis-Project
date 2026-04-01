@@ -1,0 +1,11 @@
+torch
+transformers
+tensorflow
+scikit-learn
+pandas
+numpy
+matplotlib
+seaborn
+nltk
+gensim
+tqdm
